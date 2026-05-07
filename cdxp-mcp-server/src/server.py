@@ -32,8 +32,9 @@ except ImportError:
     sys.stderr.write("Install the MCP SDK: pip install mcp\n")
     sys.exit(1)
 
+_DEFAULT_SCRIPTS_DIR = Path(__file__).resolve().parents[2] / "scripts"
 CDXP_SCRIPTS_DIR = Path(
-    os.environ.get("CDXP_SCRIPTS_DIR", "/Users/johnbradley/CredexAI/scripts")
+    os.environ.get("CDXP_SCRIPTS_DIR", str(_DEFAULT_SCRIPTS_DIR))
 ).resolve()
 
 server = Server("cdxp")

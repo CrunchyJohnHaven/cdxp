@@ -26,7 +26,7 @@ If it's worth 5 minutes to point your dev environment at proxy.credexai.org and 
 Founder, CredexAI
 hello@credexai.org
 
-P.S. Source: github.com/credexai/cdxp · Whitepaper: credexai.org/whitepaper
+P.S. Source: github.com/CrunchyJohnHaven/cdxp · Whitepaper: credexai.org/whitepaper
 
 ---
 
@@ -53,7 +53,7 @@ The MVP is built on the open-source CDXP toolkit (Apache-2.0/MIT, ~4,200 LOC). W
 — John Bradley · Founder, CredexAI · hello@credexai.org
 
 Free trial: proxy.credexai.org
-Source: github.com/credexai/cdxp
+Source: github.com/CrunchyJohnHaven/cdxp
 
 ---
 

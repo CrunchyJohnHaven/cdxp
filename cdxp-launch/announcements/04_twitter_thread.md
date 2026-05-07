@@ -74,7 +74,7 @@ If you don't fit, please don't subscribe.
 
 🔗 proxy.credexai.org
 📄 credexai.org/whitepaper
-💻 github.com/credexai/cdxp
+💻 github.com/CrunchyJohnHaven/cdxp
 
 ---
 

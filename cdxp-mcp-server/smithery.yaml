@@ -1,5 +1,5 @@
 # smithery.yaml — Smithery marketplace configuration for cdxp MCP server.
-# Submit via: smithery mcp publish smithery.yaml -n credexai/cdxp
+# Submit via: smithery mcp publish smithery.yaml -n CrunchyJohnHaven/cdxp
 
 name: cdxp
 displayName: CDXP — Codebase Compression + Wire Format
@@ -17,7 +17,7 @@ description: |
 author: CredexAI
 authorEmail: hello@credexai.org
 homepage: https://credexai.org
-repository: https://github.com/credexai/cdxp
+repository: https://github.com/CrunchyJohnHaven/cdxp
 license: Apache-2.0
 
 tags:

@@ -30,9 +30,9 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://credexai.org"
-Repository = "https://github.com/credexai/cdxp"
-Documentation = "https://github.com/credexai/cdxp/blob/main/cdxp-mcp-server/README.md"
-Issues = "https://github.com/credexai/cdxp/issues"
+Repository = "https://github.com/CrunchyJohnHaven/cdxp"
+Documentation = "https://github.com/CrunchyJohnHaven/cdxp/blob/main/cdxp-mcp-server/README.md"
+Issues = "https://github.com/CrunchyJohnHaven/cdxp/issues"
 
 [project.scripts]
 cdxp-mcp-server = "cdxp_mcp_server:cli"

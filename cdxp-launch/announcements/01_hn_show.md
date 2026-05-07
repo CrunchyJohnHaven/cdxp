@@ -40,7 +40,7 @@ Honest about what this isn't: it's not Cognition Devin (I don't have their custo
 
 If you run agent traffic on Anthropic and your bill has long-context system prompts or repetitive codebase contexts, the free trial will tell you in 24 hours whether this is worth the $50.
 
-Source: github.com/credexai/cdxp · whitepaper: credexai.org/whitepaper · me: hello@credexai.org
+Source: github.com/CrunchyJohnHaven/cdxp · whitepaper: credexai.org/whitepaper · me: hello@credexai.org
 
 ---
 

@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-  "name": "io.github.credexai/cdxp",
+  "name": "io.github.CrunchyJohnHaven/cdxp",
   "description": "Codebase-map compression + wire-format encoding + local-LLM body-fill for inter-agent coordination. Drop-in middleware that lets any MCP-enabled agent compress repo context 3-6× before sending to a frontier model, encode worker handoffs in a closed-vocabulary wire format, and expand metacode designs into source code at $0 remote API cost.",
   "version": "0.1.0",
   "repository": {
-    "url": "https://github.com/credexai/cdxp",
+    "url": "https://github.com/CrunchyJohnHaven/cdxp",
     "source": "github"
   },
   "websiteUrl": "https://credexai.org",

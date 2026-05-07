@@ -26,7 +26,7 @@ What survived the hostile review: 100% strict-tool-use compliance measured (50/5
 
 If you run agent traffic on Anthropic and your bill has long-context system prompts or repetitive codebase contexts, the free trial will tell you in 24 hours whether this is worth $50/mo.
 
-Free trial: proxy.credexai.org · Whitepaper: credexai.org/whitepaper · Source: github.com/credexai/cdxp
+Free trial: proxy.credexai.org · Whitepaper: credexai.org/whitepaper · Source: github.com/CrunchyJohnHaven/cdxp
 
 #AIengineering #LLMOps #Anthropic #FinOps #OpenSource
 
@@ -76,7 +76,7 @@ The proxy MVP makes one specific claim: 30-60% savings on long-context, repetiti
 If you run agent infrastructure that fits this profile, try it. If you don't fit, don't subscribe — I'd rather have an honest churn signal than a misfit customer.
 
 Whitepaper: credexai.org/whitepaper
-Source: github.com/credexai/cdxp
+Source: github.com/CrunchyJohnHaven/cdxp
 Free trial: proxy.credexai.org
 
 ---

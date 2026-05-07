@@ -61,7 +61,7 @@ Then add to your MCP client config (e.g. Claude Desktop's `claude_desktop_config
 ### From source
 
 ```bash
-git clone https://github.com/credexai/cdxp.git
+git clone https://github.com/CrunchyJohnHaven/cdxp.git
 cd cdxp
 pip install -e cdxp-mcp-server
 ```
@@ -80,7 +80,7 @@ The MCP client will invoke the tool, get back a ~100KB structured map (vs 13MB r
 ## Reproduce the headline numbers
 
 ```bash
-git clone https://github.com/credexai/cdxp.git
+git clone https://github.com/CrunchyJohnHaven/cdxp.git
 cd cdxp
 python3 scripts/cdxp_benchmark.py --quick --out benchmark.json
 ```

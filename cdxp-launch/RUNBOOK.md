@@ -9,9 +9,9 @@
 Open these to confirm everything is on disk:
 
 ```bash
-ls /Users/johnbradley/CredexAI/cdxp-mcp-server/   # MCP server package
-ls /Users/johnbradley/CredexAI/cdxp-proxy/        # Cloudflare Worker
-ls /Users/johnbradley/CredexAI/cdxp-launch/       # Announcement drafts
+ls cdxp-mcp-server/   # MCP server package
+ls cdxp-proxy/        # Cloudflare Worker
+ls cdxp-launch/       # Announcement drafts
 ```
 
 You should see:
@@ -27,14 +27,14 @@ If anything is missing, message me.
 
 ```bash
 cd /Users/johnbradley/CredexAI
-gh repo create credexai/cdxp --public --source=. --push --description "Codebase-map compression + wire-format encoding + local-LLM body-fill for inter-agent coordination. Apache-2.0 / MIT."
+gh repo create CrunchyJohnHaven/cdxp --public --source=. --push --description "Codebase-map compression + wire-format encoding + local-LLM body-fill for inter-agent coordination. Apache-2.0 / MIT."
 
 # OR if the repo already exists:
-git remote add github git@github.com:credexai/cdxp.git
+git remote add github git@github.com:CrunchyJohnHaven/cdxp.git
 git push github main
 ```
 
-The MCP Registry submission requires a public GitHub repo — this is the gate. Verify https://github.com/credexai/cdxp resolves.
+The MCP Registry submission requires a public GitHub repo — this is the gate. Verify https://github.com/CrunchyJohnHaven/cdxp resolves.
 
 ---
 
@@ -43,7 +43,7 @@ The MCP Registry submission requires a public GitHub repo — this is the gate. 
 The MCP Registry hosts metadata, not artifacts. The package needs to live on PyPI first.
 
 ```bash
-cd /Users/johnbradley/CredexAI/cdxp-mcp-server
+cd cdxp-mcp-server
 python3 -m pip install --upgrade build twine
 python3 -m build
 python3 -m twine upload dist/*
@@ -60,7 +60,7 @@ Verify https://pypi.org/project/cdxp-mcp-server/ resolves with version 0.1.0.
 # Install the publisher CLI
 npm install -g @modelcontextprotocol/mcp-publisher
 
-cd /Users/johnbradley/CredexAI/cdxp-mcp-server
+cd cdxp-mcp-server
 
 # Authenticate via GitHub
 mcp-publisher login
@@ -81,23 +81,23 @@ Verify https://registry.modelcontextprotocol.io/v0/servers?search=cdxp returns o
 ```bash
 npm install -g @smithery/cli
 
-cd /Users/johnbradley/CredexAI/cdxp-mcp-server
+cd cdxp-mcp-server
 
 # Authenticate (uses your Smithery account; create at smithery.ai if needed)
 smithery login
 
 # Publish the bundle
-smithery mcp publish smithery.yaml -n credexai/cdxp
+smithery mcp publish smithery.yaml -n CrunchyJohnHaven/cdxp
 ```
 
-Verify https://smithery.ai/server/credexai/cdxp resolves.
+Verify https://smithery.ai/server/CrunchyJohnHaven/cdxp resolves.
 
 ---
 
 ## ☐ Step 5 — Deploy the proxy to Cloudflare Workers (~15 min)
 
 ```bash
-cd /Users/johnbradley/CredexAI/cdxp-proxy
+cd cdxp-proxy
 npm install
 npx wrangler login
 
@@ -133,11 +133,11 @@ Follow `cdxp-proxy/STRIPE_PAYMENT_LINK_CONFIG.md` exactly. Two products: Pulse $
 Copy the resulting Payment Link URLs and:
 1. Update `cdxp-proxy/src/index.ts` (replace `STRIPE_LINK_PLACEHOLDER`).
 2. Update `cdxp-launch/announcements/*.md` (every file references the trial URL).
-3. Redeploy: `cd /Users/johnbradley/CredexAI/cdxp-proxy && npx wrangler deploy`.
+3. Redeploy: `cd cdxp-proxy && npx wrangler deploy`.
 
 ```bash
 # Set the Stripe webhook signing secret on the Worker
-cd /Users/johnbradley/CredexAI/cdxp-proxy
+cd cdxp-proxy
 npx wrangler secret put STRIPE_WEBHOOK_SECRET
 # paste the secret from the Stripe webhook dashboard when prompted
 ```
@@ -198,7 +198,7 @@ Log into Stripe dashboard daily for:
 
 Log into MCP Registry / Smithery weekly for:
 - Install count
-- GitHub stars on credexai/cdxp
+- GitHub stars on CrunchyJohnHaven/cdxp
 
 ---
 
