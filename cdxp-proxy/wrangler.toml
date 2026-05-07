@@ -1,0 +1,35 @@
+name = "cdxp-proxy"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Routes — point proxy.credexai.org → this Worker after DNS update
+# John needs to: in Cloudflare dashboard, add proxy.credexai.org as a route
+# routes = [
+#   { pattern = "proxy.credexai.org/*", zone_name = "credexai.org" }
+# ]
+
+# KV namespaces for usage telemetry + subscription state
+# John needs to create these in Cloudflare dashboard:
+#   wrangler kv:namespace create USAGE_KV
+#   wrangler kv:namespace create SUBSCRIPTIONS
+[[kv_namespaces]]
+binding = "USAGE_KV"
+id = "REPLACE_WITH_USAGE_KV_ID"
+
+[[kv_namespaces]]
+binding = "SUBSCRIPTIONS"
+id = "REPLACE_WITH_SUBSCRIPTIONS_KV_ID"
+
+# Secrets to set via: wrangler secret put STRIPE_WEBHOOK_SECRET
+# (we don't put the secret values in this file)
+
+# Build settings
+[build]
+command = ""
+
+[observability]
+enabled = true
+
+[vars]
+PROXY_VERSION = "0.1.0"

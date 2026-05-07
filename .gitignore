@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Node / Cloudflare Workers
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# Local secrets
+.env
+.env.*
+!.env.example

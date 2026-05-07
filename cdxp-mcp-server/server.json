@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.credexai/cdxp",
+  "description": "Codebase-map compression + wire-format encoding + local-LLM body-fill for inter-agent coordination. Drop-in middleware that lets any MCP-enabled agent compress repo context 3-6× before sending to a frontier model, encode worker handoffs in a closed-vocabulary wire format, and expand metacode designs into source code at $0 remote API cost.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/credexai/cdxp",
+    "source": "github"
+  },
+  "websiteUrl": "https://credexai.org",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "cdxp-mcp-server",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "python3",
+      "runtimeArguments": [
+        {
+          "type": "named",
+          "name": "--module",
+          "value": "cdxp_mcp_server"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "CDXP_SCRIPTS_DIR",
+          "description": "Absolute path to the CDXP toolkit scripts/ directory on the host. Optional; defaults to bundled scripts.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ],
+  "remotes": [],
+  "$meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "tool": "cdxp",
+      "version": "0.1.0",
+      "buildInfo": {
+        "commitTime": "2026-05-07T00:00:00Z"
+      }
+    }
+  }
+}

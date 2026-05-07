@@ -1,0 +1,86 @@
+# smithery.yaml — Smithery marketplace configuration for cdxp MCP server.
+# Submit via: smithery mcp publish smithery.yaml -n credexai/cdxp
+
+name: cdxp
+displayName: CDXP — Codebase Compression + Wire Format
+version: 0.1.0
+description: |
+  Drop-in MCP middleware that compresses repo context 3-6× before sending
+  to your frontier model, encodes inter-agent handoffs in a closed-vocabulary
+  wire format with 100% measured strict-tool-use compliance, and expands
+  metacode designs into source code at $0 remote API cost via local Ollama.
+
+  Built on the open-source CDXP toolkit (Apache-2.0/MIT, ~4,200 LOC).
+  Published under an evidence-ledger discipline — the whitepaper publishes
+  its own velocity FAIL and TCO erosion findings rather than hiding them.
+
+author: CredexAI
+authorEmail: hello@credexai.org
+homepage: https://credexai.org
+repository: https://github.com/credexai/cdxp
+license: Apache-2.0
+
+tags:
+  - codebase-compression
+  - wire-format
+  - prompt-caching
+  - finops
+  - cost-optimization
+  - inter-agent
+  - multi-agent
+  - body-fill
+  - local-llm
+  - ollama
+
+categories:
+  - developer-tools
+  - cost-optimization
+  - middleware
+
+# How Smithery should run the server
+runtime:
+  type: stdio
+  command: python3
+  args:
+    - "-m"
+    - "cdxp_mcp_server"
+
+# Configuration the user can pass at install time
+configSchema:
+  type: object
+  properties:
+    cdxpScriptsDir:
+      type: string
+      description: |
+        Absolute path to the CDXP toolkit scripts/ directory on the host.
+        Defaults to the bundled scripts shipped with the package.
+      default: ""
+  required: []
+
+# Tool inventory (helps Smithery's discovery / search)
+tools:
+  - name: cdxp_codemap_measure
+    description: Compress a local codebase into a CDXP map (3-6× chars compression typical)
+  - name: cdxp_compress_handoff
+    description: Encode inter-agent handoff into CDXP wire format
+  - name: cdxp_estimate_savings
+    description: Side-by-side cost comparison for an Anthropic Messages API payload
+  - name: cdxp_compile_metacode
+    description: Compile M1 metacode to skeleton source; optional local-Ollama body-fill
+
+# Compatibility matrix
+clients:
+  - claude-desktop
+  - cursor
+  - continue
+  - cline
+  - goose
+  - chatgpt-desktop
+
+# Honest disclosures shown in the listing
+notes: |
+  Honest disclosure: CDXP body-fill is 4.21× SLOWER than Sonnet baseline at
+  single-function scope (measured, n=5). Architecture pays at sustained
+  throughput (>4,400 lines/month per team). Wire compression on Anthropic
+  native tokenizer is ~1.6-1.8× (lower than the cl100k_base proxy suggested).
+  Full whitepaper with 85 claim_ids: see repo.

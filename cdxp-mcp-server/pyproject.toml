@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdxp-mcp-server"
+version = "0.1.0"
+description = "MCP server exposing CDXP codebase compression + wire format + body-fill tools to any MCP client"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [
+    {name = "CredexAI", email = "hello@credexai.org"},
+]
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "tiktoken>=0.7.0",
+]
+keywords = ["mcp", "model-context-protocol", "codebase-compression", "agent-coordination", "finops", "ollama", "anthropic"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://credexai.org"
+Repository = "https://github.com/credexai/cdxp"
+Documentation = "https://github.com/credexai/cdxp/blob/main/cdxp-mcp-server/README.md"
+Issues = "https://github.com/credexai/cdxp/issues"
+
+[project.scripts]
+cdxp-mcp-server = "cdxp_mcp_server:cli"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

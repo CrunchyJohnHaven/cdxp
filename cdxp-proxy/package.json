@@ -1,0 +1,23 @@
+{
+  "name": "cdxp-proxy",
+  "version": "0.1.0",
+  "description": "Anthropic-compatible API proxy with CDXP compression + 4-breakpoint prompt caching. BYO Anthropic key, $/mo for the optimization layer.",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "kv:create:usage": "wrangler kv:namespace create USAGE_KV",
+    "kv:create:subs": "wrangler kv:namespace create SUBSCRIPTIONS",
+    "secret:stripe": "wrangler secret put STRIPE_WEBHOOK_SECRET"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240909.0",
+    "wrangler": "^3.78.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "Apache-2.0"
+}
